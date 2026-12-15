@@ -1,9 +1,16 @@
 ### Minwoo Lee (이민우)
 
 B.S. Candidate in Artificial Intelligence, Kangnam University (Expected Feb. 2027, GPA 4.27 / 4.5)  
-Research Interests: Vision-Language-Action (VLA) Models, Mobile Robot Navigation, On-Device Embodied AI
+**Research Interests:** Vision-Language-Action (VLA) Models, Mobile Robot Navigation, On-Device Embodied AI  
+**Stack & Hardware:** `PyTorch` · `ROS2` · `Jetson Orin NX` · `Serbot 2` · `LIBERO` · `Habitat`
 
-[Homepage](https://minuum.github.io/) · [CV (PDF)](https://minuum.github.io/CV_MinwooLee.pdf) · [EdgeGround-VLA Project](https://minuum.github.io/EdgeGroundVLA/) · [Google Scholar](https://scholar.google.com/citations?user=vXjVaH4AAAAJ) · `minwool0357@gmail.com`
+<p>
+  <a href="https://minuum.github.io/"><img src="https://img.shields.io/badge/Homepage-minuum.github.io-24292f?style=flat-square" alt="Homepage" /></a>
+  <a href="https://minuum.github.io/CV_MinwooLee.pdf"><img src="https://img.shields.io/badge/CV-PDF-0969da?style=flat-square" alt="CV PDF" /></a>
+  <a href="https://minuum.github.io/EdgeGroundVLA/"><img src="https://img.shields.io/badge/Project-EdgeGround--VLA-1f883d?style=flat-square" alt="EdgeGround-VLA" /></a>
+  <a href="https://scholar.google.com/citations?user=vXjVaH4AAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="mailto:minwool0357@gmail.com"><img src="https://img.shields.io/badge/Email-minwool0357%40gmail.com-57606a?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
